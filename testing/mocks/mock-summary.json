@@ -1,0 +1,7 @@
+{
+  "artifactId" : "partner-integration-hub",
+  "status" : "NO_MOCKS_FOUND",
+  "message" : "No mock services found for microserviceId",
+  "endpointCount" : 0,
+  "generatedAt" : "2026-12-27T17:34:59.234294730Z"
+}
