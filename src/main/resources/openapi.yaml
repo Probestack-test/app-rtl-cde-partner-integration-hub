@@ -19,5 +19,11 @@ paths:
           description: Items retrieved
       summary: List items
       x-accepts: application/json
+  /me:
+    get:
+      responses:
+        "200":
+          description: Profile Details Fetched Successfully
+      operationId: getProfileDetails
 components:
   schemas: {}

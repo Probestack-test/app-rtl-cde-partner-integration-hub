@@ -41,4 +41,17 @@ public class DefaultApiController implements DefaultApi {
             throw e;
         }
     }
+
+    @Override()
+    public ResponseEntity<Void> getProfileDetails() {
+        log.info("Processing getProfileDetails request");
+        try {
+            var response = defaultService.getProfileDetails();
+            log.info("getProfileDetails completed successfully");
+            return response;
+        } catch (Exception e) {
+            log.error("Failed to process getProfileDetails: {}", e.getMessage(), e);
+            throw e;
+        }
+    }
 }

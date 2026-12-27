@@ -66,4 +66,26 @@ public interface DefaultApi {
                 return new ResponseEntity<>(HttpStatus.NOT_IMPLEMENTED);
                                                             }
 
+
+    /**
+     * GET /me
+     *
+     * @return Profile Details Fetched Successfully (status code 200)
+     */
+    @Operation(
+        operationId = "getProfileDetails",
+        responses = {
+            @ApiResponse(responseCode = "200", description = "Profile Details Fetched Successfully")
+        }
+    )
+    @RequestMapping(
+        method = RequestMethod.GET,
+        value = "/me"
+    )
+    
+    default ResponseEntity<Void> getProfileDetails(
+        
+    ) {
+                        return new ResponseEntity<>(HttpStatus.NOT_IMPLEMENTED);
+                                    }
 }
